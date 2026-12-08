@@ -1151,7 +1151,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                 href="<?= htmlspecialchars($mainWebsiteUrl, ENT_QUOTES, 'UTF-8') ?>"
                 target="_blank"
                 rel="noopener">
-                Visit Upcoming IEEE Conference Website
+                Visit Upcoming Conference Website
             </a>
 
         </nav>
@@ -1177,7 +1177,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                     </div>
 
                     <h1>
-                        SmartSSD
+                        AI SmartSSD
                         <span class="hero-title-accent">2027</span>
                     </h1>
 
@@ -1192,7 +1192,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                             href="<?= htmlspecialchars($mainWebsiteUrl, ENT_QUOTES, 'UTF-8') ?>"
                             target="_blank"
                             rel="noopener">
-                            Visit Upcoming IEEE Conference Website
+                            Visit Upcoming Conference Website
                             <span>→</span>
                         </a>
 
@@ -1583,7 +1583,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                     href="<?= htmlspecialchars($mainWebsiteUrl, ENT_QUOTES, 'UTF-8') ?>"
                     target="_blank"
                     rel="noopener">
-                    Visit Upcoming IEEE Conference Website
+                    Visit Upcoming Conference Website
                     <span>↗</span>
                 </a>
 
