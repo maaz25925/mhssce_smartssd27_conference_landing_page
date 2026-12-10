@@ -1204,7 +1204,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                 <div class="hero-snapshot reveal">
 
                     <div class="snapshot-label">
-                        Conference Snapshot
+                        1<sup>st</sup> International Conference Snapshot
                     </div>
 
                     <div class="snapshot-number">
@@ -1219,7 +1219,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
 
                     <div class="snapshot-meta">
                         <span>AI SmartSSD</span>
-                        <span>2027</span>
+                        <span>2026</span>
                     </div>
 
                 </div>
@@ -1596,6 +1596,8 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
 
     <footer>
         Anjuman-I-Islam's M. H. Saboo Siddik College of Engineering, Byculla, Mumbai · AI SmartSSD 2027
+        <br>
+        The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
     </footer>
 
 
