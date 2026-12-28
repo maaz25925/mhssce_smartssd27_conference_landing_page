@@ -13,7 +13,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
 
     <meta
         name="description"
-        content="AI SmartSSD 2027 — International Conference on Smart Systems for Sustainable Development at MHSSCE.">
+        content="AI SmartSSD 2027 — International Conference on Artificial Intelligence and Smart Systems for Sustainable Development at MHSSCE.">
 
     <title>AI SmartSSD 2027 | MHSSCE</title>
 
@@ -1182,7 +1182,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                     </h1>
 
                     <p class="hero-subtitle">
-                        International Conference on Smart Systems for Sustainable Development - bringing together research, technology and ideas for a smarter future.
+                        International Conference on Artificial Intelligence and Smart Systems for Sustainable Development - bringing together research, technology and ideas for a smarter future.
                     </p>
 
                     <div class="hero-actions">
@@ -1470,7 +1470,7 @@ $mainWebsiteUrl = 'https://mhssce-ssd-27-conference.vercel.app/';
                         </h2>
 
                         <p class="section-description">
-                            Browse the conference visuals below. The carousel is structured so individual photographs can be added later without changing the page layout.
+                            Browse the conference visuals below.
                         </p>
 
                     </div>
